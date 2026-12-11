@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="JESMITH Underwear & Basics — básicos esenciales: medias, boxers y bibidís. Compra por WhatsApp.">
+<title>JESMITH Underwear & Basics</title>
+<meta name="theme-color" content="#171717">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<!-- Al compartir el enlace (WhatsApp, Facebook). Cuando tengas tu dominio, agrega:
+     <meta property="og:image" content="https://TU-DOMINIO/assets/img/medias-pack.jpg"> -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_PE">
+<meta property="og:title" content="JESMITH Underwear & Basics">
+<meta property="og:description" content="Medias, boxers y bibidís. Arma tu pedido y recíbelo coordinado por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- Estilos: el orden importa (variables → base → layout → componentes → responsive) -->
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<div class="topline">DELIVERY <span>·</span> ENVÍOS A TODO EL PERÚ</div>
+<header class="site-header">
+  <button class="icon-btn mobile-menu" id="mobileMenu" aria-label="Abrir menú">☰</button>
+  <a class="logo" href="#inicio">
+  <span class="logo-name">JESMITH</span>
+  <span class="logo-subtitle">UNDERWEAR &amp; BASICS</span>
+</a>
+  <nav id="mainNav"><a href="#inicio">Inicio</a><a href="#categoria/medias">Medias</a><a href="#categoria/boxers">Boxers</a><a href="#categoria/bibidis">Bibidís</a></nav>
+  <div class="header-actions"><button class="icon-btn" id="searchToggle" aria-label="Buscar">⌕</button><button class="cart-trigger" id="cartOpen">Bolsa <span id="cartCount">0</span></button></div>
+</header>
+<div class="searchbar hidden" id="searchBar"><input id="searchInput" placeholder="Busca medias, boxers, bibidís…"><button id="searchGo">Buscar</button></div>
+<main id="app" aria-live="polite"></main>
+<footer class="footer">
+  <div><a class="logo logo-light" href="#inicio">
+  <span class="logo-name">JESMITH</span>
+  <span class="logo-subtitle">UNDERWEAR &amp; BASICS</span>
+</a><p>Básicos esenciales para todos los días.</p></div>
+  <div><strong>ATENCIÓN</strong><a href="#categoria/medias">Catálogo</a><a href="#entregas">Entregas y pagos</a><a href="#preguntas">Preguntas frecuentes</a><a href="#" id="footerWhats">WhatsApp</a><div id="footerExtra"></div></div>
+  <div><strong>COMPRA CON CONFIANZA</strong><p>Yape · Plin · Efectivo</p><p>Delivery gratis en Los Olivos</p><p>Envíos a provincias por agencias</p></div>
+  <small>© <span id="year"></span> JESMITH. Todos los derechos reservados.</small>
+</footer>
+<a class="wa-float" id="waFloat" href="#" aria-label="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="#fff" d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.4.7 4.6 1.9 6.5L3.3 29l7.2-1.9c1.8 1 3.8 1.5 5.5 1.5 7 0 12.6-5.6 12.6-12.5S23 3 16 3zm0 22.9c-1.7 0-3.4-.5-4.8-1.4l-.4-.2-4.3 1.1 1.1-4.2-.3-.4a10.3 10.3 0 0 1-1.6-5.5C5.7 9.9 10.3 5.3 16 5.3s10.3 4.6 10.3 10.2S21.700 25.900 16 25.900zm5.700-7.700c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.2-.8 1-1 1.200-.4.200-.7.100a8.400 8.400 0 0 1-4.100-3.600c-.3-.5.300-.5.900-1.600.1-.2 0-.4 0-.5l-1-2.300c-.3-.6-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.400 3.700 3.700 0 0 0-1.100 2.700c0 1.600 1.200 3.200 1.300 3.400s2.300 3.500 5.600 4.900c2.100.9 2.900 1 3.900.8.600-.1 1.900-.8 2.200-1.500s.3-1.400.2-1.500-.3-.2-.6-.4z"/></svg>
+</a>
+<div class="overlay hidden" id="overlay"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Carrito">
+  <div class="drawer-head"><div><span class="eyebrow">TU SELECCIÓN</span><h2>Tu bolsa</h2></div><button class="icon-btn" id="cartClose" aria-label="Cerrar">×</button></div>
+  <div id="cartItems" class="cart-items"></div>
+  <div class="drawer-bottom"><div class="subtotal"><span>Subtotal referencial</span><strong id="cartSubtotal">S/ 0.00</strong></div><p class="muted tiny">Delivery gratis en Los Olivos. El costo de envío a otros destinos se confirma contigo por WhatsApp.</p><button class="btn btn-dark full" id="checkoutOpen">Continuar pedido <span>→</span></button><button class="plain-link full" id="continueShopping">Seguir comprando</button></div>
+</aside>
+<div class="modal hidden" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+  <button class="icon-btn modal-close" id="checkoutClose" aria-label="Cerrar">×</button>
+  <span class="eyebrow">ÚLTIMO PASO</span><h2 id="checkoutTitle">¿Dónde lo enviamos?</h2>
+  <p class="muted">Completa tus datos. Te enviaremos el resumen a WhatsApp para confirmar disponibilidad y costo de envío.</p>
+  <form id="checkoutForm">
+    <label>Nombre completo<input name="name" required placeholder="Tu nombre"></label>
+    <label>Celular<input name="phone" required inputmode="tel" placeholder="Tu número de contacto"></label>
+    <label>Distrito / ciudad<input name="district" required placeholder="Ej. Los Olivos, Lima"></label>
+    <label>Dirección o agencia de recojo<textarea name="address" rows="2" placeholder="Dirección, referencia o agencia Shalom"></textarea></label>
+    <label>Forma de entrega<select name="delivery"><option>Delivery / envío a domicilio</option><option>Recojo coordinado</option><option>Envío por agencia (Shalom u otra)</option></select></label>
+    <label>Nota adicional<textarea name="note" rows="2" placeholder="Horario, referencia u otra indicación"></textarea></label>
+    <button class="btn btn-dark full" type="submit">Enviar pedido por WhatsApp ↗</button>
+  </form>
+</div>
+<noscript>Activa JavaScript para ver la tienda.</noscript>
+<!-- Todo el código arranca desde js/main.js (módulos) -->
+<script type="module" src="js/main.js"></script>
+</body></html>

@@ -1,0 +1,18 @@
+/* ==========================================================
+   VARIABLES: colores y tipografías de la marca JESMITH.
+   Cambia el aspecto de toda la tienda editando solo este archivo.
+   ========================================================== */
+
+:root {
+  --color-ink: #171717;        /* negro principal: textos, botones */
+  --color-gold: #a58d6e;       /* dorado suave: acentos */
+  --color-gold-dark: #8d785e;  /* dorado al pasar el mouse */
+  --color-cream: #f4f3ef;      /* fondo crema de secciones */
+  --color-muted: #888;         /* textos secundarios */
+  --color-text-soft: #777;     /* párrafos descriptivos */
+  --color-border: #ddd;        /* bordes de campos y botones */
+  --color-border-soft: #eee;   /* líneas divisorias suaves */
+
+  --font-body: "DM Sans", sans-serif;
+  --font-heading: Manrope, sans-serif;
+}
