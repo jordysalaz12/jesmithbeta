@@ -17,7 +17,7 @@ export const CATEGORIES = [
     name: "Boxers",
     subtitle: "Básicos que acompañan tu ritmo.",
     image:
-      "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=1000&q=85",
+      "assets/img/boxer/boxertodos.webp",
     description: "Revisa modelos disponibles y consulta tallas por WhatsApp.",
   },
   {
@@ -25,7 +25,7 @@ export const CATEGORIES = [
     name: "Bibidís",
     subtitle: "Una base para todos los días.",
     image:
-      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=1000&q=85",
+      "assets/img/bibidis/bibidimuestra.webp",
     description: "Explora los básicos disponibles y consulta colores y tallas.",
   },
 ];

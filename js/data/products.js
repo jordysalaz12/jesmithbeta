@@ -61,7 +61,13 @@ export const PRODUCTS = [
     colors: ["Negro", "Plomo", "Azul"],
     sizes: ["M", "L", "XL"],
     image:
-      "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=1100&q=85",
+      "assets/img/boxer/boxertodos.webp",
+      images: [
+      "assets/img/boxer/boxertodos.webp",
+      "assets/img/boxer/modelo1.webp",
+      "assets/img/boxer/modelo2.webp",
+      "assets/img/boxer/modelo3.webp",
+    ],
   },
   {
     id: "bibidis",
@@ -78,7 +84,14 @@ export const PRODUCTS = [
     colors: ["Blanco", "Negro", "Plomo"],
     sizes: ["M", "L", "XL"],
     image:
-      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=1100&q=85",
+      "assets/img/bibidis/bibidimuestra.webp",
+    images: [
+      "assets/img/bibidis/bibidimuestra.webp",
+      "assets/img/bibidis/bibidi1.webp",
+      "assets/img/bibidis/bibidi2.webp",
+      "assets/img/bibidis/bibidi4.webp",
+      "assets/img/bibidis/bibidi3.webp",
+    ],  
   },
 ];
 
